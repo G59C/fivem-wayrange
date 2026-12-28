@@ -19,4 +19,8 @@ assert(message == 'Waypoint: 500 m')
 pin.x, pin.y = 1609.344, 0
 commands.range(0,{'mi'})
 assert(message == 'Waypoint: 1.00 mi')
+-- Switch units exactly at one kilometre.
+pin.x, pin.y = 600, 800
+commands.range(0,{})
+assert(message == 'Waypoint: 1.00 km')
 print('Passed fivem-wayrange')
